@@ -1,0 +1,11 @@
+COPY GRANULARITY LAB
+KV-cache transfer measurements and copy granularity
+MODEL               DATA (GB)  AVG COPY (KB)    COPIES / GB     TOTAL COPIES
+-----------------------------------------------------------------------------------------------
+DeepSeek-V3             22.22        133.900          7,468          165,939
+Qwen3-235B              14.94          4.096        244,141        3,647,467
+
+Qwen moves 32.8% fewer bytes, but generates 21.98x as many total copy operations.
+
+Total copy counts are derived from rounded paper values: data GB × copies per GB.
+Run with -simulate to explore a deliberately simplified cost model using your own assumptions.

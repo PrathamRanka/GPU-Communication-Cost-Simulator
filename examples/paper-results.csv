@@ -1,0 +1,3 @@
+scenario,data_gb,copies_per_gb,total_copies_derived,avg_copy_kb
+DeepSeek-V3,22.22,7468,165939,133.9
+Qwen3-235B,14.94,244141,3647467,4.096
